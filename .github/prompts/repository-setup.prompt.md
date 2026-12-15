@@ -154,16 +154,6 @@ exist. Do not skip items just because a file already exists.
     You must also install the [GitHub OpenCode app](https://github.com/apps/opencode-agent)
     or follow the [manual setup guide](https://opencode.ai/docs/github/#manual-setup).
 
-- [ ] **`.github/workflows/cogni-ai-agent.yml`**
-  - Check if file exists
-  - Reference: `https://github.com/Cogni-AI-OU/.github/blob/main/.github/workflows/cogni-ai-agent.yml`
-  - Purpose: Logic for the Cogni AI Agent
-  - Action: Create as a standalone workflow
-
-  - Note: Requires `OPENCODE_API_KEY` secret to be set in repository settings.
-    You must also install the [GitHub OpenCode app](https://github.com/apps/opencode-agent)
-    or follow the [manual setup guide](https://opencode.ai/docs/github/#manual-setup).
-
 - [ ] **`.github/workflows/devcontainer-ci.yml`**
   - Check if file exists (only if `.devcontainer/` directory exists)
   - Reference: `https://github.com/Cogni-AI-OU/.github/blob/main/.github/workflows/devcontainer-ci.yml`
@@ -227,6 +217,15 @@ exist. Do not skip items just because a file already exists.
   - Reference: `https://github.com/Cogni-AI-OU/.github/blob/main/.github/pre-commit-matcher.json`
   - Purpose: GitHub Actions problem matcher for pre-commit output
   - Action: Copy from reference if missing
+
+- [ ] **`.github/GITHUB-WORKFLOWS.md`**
+  - Check if file exists
+  - Reference: `https://github.com/Cogni-AI-OU/.github/blob/main/.github/GITHUB-WORKFLOWS.md`
+  - Purpose: Documentation for GitHub workflows, agents, and problem matchers
+  - Action: Create if missing; if exists, **PRESERVE** existing repository-specific documentation
+    and **MERGE** missing organization-standard sections
+  - Content: Workflow templates overview, agent prompts usage, problem matchers configuration, security notes
+  - Customize: Update workflow references and add repository-specific workflow documentation
 
 - [ ] **`.github/workflows/README.md`**
   - Check if file exists

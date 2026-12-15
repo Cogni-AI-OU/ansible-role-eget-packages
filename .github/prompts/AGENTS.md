@@ -9,7 +9,10 @@ For a human-readable overview, see [README.md](README.md).
 
 | Prompt | Format | Purpose |
 | ------ | ------ | ------- |
+| [default.prompt.yml](default.prompt.yml) | YAML | Default prompt for the Cogni AI Agent workflow |
+| [pr-review.prompt.md](pr-review.prompt.md) | Markdown | Pull request review prompt |
 | [repository-setup.prompt.md](repository-setup.prompt.md) | Markdown | Full repository setup checklist using org standards from Cogni-AI-OU/.github |
+| [test.prompt.yml](test.prompt.yml) | YAML | Example prompt for testing prompt loading |
 
 ## Notes
 

@@ -2,13 +2,13 @@
 
 ## Project Overview
 
-This is an Ansible role template repository. It provides standardized structure,
-GitHub Actions workflows, issue/PR templates, and coding standards for creating
-reusable Ansible roles.
+This is the Ansible role for installing binaries from a configurable list of
+package names using predefined eget commands. It provides standardized structure,
+GitHub Actions workflows, issue/PR templates, and coding standards.
 
 Key contents:
 
-- **Ansible role structure**: Standard role directories (tasks, handlers, templates, defaults, vars, meta)
+- **Ansible role structure**: Standard role directories (tasks, handlers, defaults, vars, meta)
 - **CI/CD workflows**: Pre-commit checks, linting, Molecule testing
 - **Agent configurations**: `AGENTS.md` and workflow metadata for AI coding assistants
 
@@ -110,7 +110,7 @@ runtime and as the source of required controller-side dependencies.
 ├── meta/                    # Role metadata and dependencies
 ├── molecule/                # Molecule test scenarios
 ├── tasks/                   # Main role tasks
-├── templates/               # Jinja2 templates
+├── tests/                   # Docker-based test playbooks and inventory
 ├── vars/                    # Role variables
 ├── AGENTS.md                # AI agent guidance
 └── README.md                # Repository documentation
